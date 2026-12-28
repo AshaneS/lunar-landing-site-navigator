@@ -6,6 +6,7 @@ import "./globals.css";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { AppSidebar } from "@/components/AppSidebar";
 import { SiteLibraryProvider } from "@/lib/site-library-context";
+import { Analytics } from "@vercel/analytics/next";
 
 const fontSans = Inter({
   subsets: ["latin"],
@@ -50,6 +51,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </main>
           </SiteLibraryProvider>
         </SidebarProvider>
+        <Analytics />
       </body>
     </html>
   );
